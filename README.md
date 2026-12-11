@@ -6,12 +6,11 @@ A portfolio project exploring an e-commerce sample database through **52 busines
 
 The goal of this project is to practice translating business questions into SQL queries and interpreting the resulting data. The project includes the original business-question PDF, a MySQL-ready dataset script, 52 revised SQL solutions, and a separate summary of dataset findings.
 
-> **Important:** The supplied dataset is a sample/practice dataset. The insights in this repository describe only this dataset and should not be interpreted as the performance of a real e-commerce company.
 
-## Tools and technologies
+ Tools and technologies
 
-- MySQL 8.0+
-- MySQL Workbench (or another MySQL 8.0+ client)
+- MySQL 
+- MySQL Workbench
 - SQL: joins, aggregations, subqueries, CTEs, window functions, date functions, conditional aggregation
 
 ## Dataset
@@ -43,8 +42,6 @@ The 52 questions are grouped into these analysis areas:
 4. **Customer lifecycle and advanced analysis:** customer lifetime value (CLV), repeat purchase rate, monthly active customers, product affinity, category growth, churn-risk indicators, and RFM analysis.
 5. **Sales trends and business performance:** daily sales, top products/customers, gender-based revenue, cancellation/delivery analysis, acquisition trends, and category revenue contribution.
 
-The complete numbered question list is in [`Business_Questions/E-Commerce_Business_Questions.pdf`](Business_Questions/E-Commerce_Business_Questions.pdf).
-
 ## Repository structure
 
 ```text
@@ -64,22 +61,10 @@ E-Commerce-SQL-Data-Analysis/
 │   ├── 04_Customer_Lifecycle_and_Advanced_Analysis.sql
 │   └── 05_Sales_Trends_and_Business_Performance.sql
 │
-├── Screenshots/
+├
 │
-├── Business_Insights.md
+├
 └── README.md
-```
-
-## How to run the project
-
-1. Install or open **MySQL 8.0 or later**.
-2. Open `Dataset/ecommerce_dataset_mysql.sql` in MySQL Workbench.
-3. Execute the full dataset script. It creates the `E_Commerce_Project` database and loads the four tables.
-4. Open `SQL_Queries/All_52_Queries.sql`, or choose an individual query file.
-5. Execute the queries in MySQL Workbench.
-6. Review the result grids and compare them with the business question.
-
-The dataset script drops and recreates the four project tables. Run it in a dedicated practice database, not in a database containing other work you need to keep.
 
 ## Important calculation rules
 
@@ -119,7 +104,7 @@ A summary of the dataset analysis is available in [`Business_Insights.md`](Busin
 - Top city by delivered revenue: **Delhi**
 - Highest-revenue month: **July 2026**
 
-See `Business_Insights.md` for the calculation basis, additional findings, and limitations.
+
 
 ## Learning outcomes
 
